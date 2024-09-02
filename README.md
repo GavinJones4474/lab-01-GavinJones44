@@ -7,7 +7,7 @@ CSC4601 Machine Learning
   - Practice linear algebra operations with numpy
 
 # Overview
-Welcome to CSC4601: Theory of Machine Learning! This first lab is designed to help brush some cobwebs off that linear algebra you were forced to take and refamiliarize yourself with the tools we will be depending on in this class. 
+Welcome to CSC4601/5601: Theory of Machine Learning! This first lab is designed to help brush some cobwebs off that linear algebra you were forced to take and refamiliarize yourself with the tools we will be depending on in this class. 
 
 In this lab you will make sure you have access to the cluster and run an interactive Jupyter notebook session on ROSIE. In addition to the hardware available to you from ROSIE, using these interactive sessions will also ensure that you are working in a version-controlled environment that has the necessary software resources for you to complete our labs.
 
@@ -18,7 +18,9 @@ This lab is unique in that we are providing you with a Jupyter notebook stub. We
   1.	To give you an organized start to completing the steps below.
   2.	To show you how your Jupyter notebooks should be organized for future labs.
   3.	Show some “tricks” of Jupyter notebooks that you might want to use in the future.
-To complete this lab you will also need the linear algebra problem set that is due this first week. 
+To complete this lab you will also need the linear algebra problem set that is due this first week.
+
+Typically for labs in this class you will have to submit a report in addition to your code. Due to the format of this first lab, you will not be required to submit this report, but in general reports will take the form of a 2-page document. Starting in lab 2, we will begin to use the report format in addition to the jupyter notebook.
 
 Labs will typically be organized into separate experiments that you will be performing. In addition to experiments (although not for this lab) you will frequently be tasked with writing your own classes in python to import and use in your notebook.
 
